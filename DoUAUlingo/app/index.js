@@ -59,33 +59,6 @@ export default function LandingPage() {
           </TouchableOpacity>
         </View>
 
-        {/* BENEFÍCIOS */}
-        <View style={styles.cards}>
-          <View style={styles.card}>
-            <Text style={styles.cardIcon}>✅</Text>
-            <Text style={styles.cardText}>
-              Acompanhe a produção em tempo real
-            </Text>
-          </View>
-
-          <View style={styles.card}>
-            <Text style={styles.cardIcon}>📅</Text>
-            <Text style={styles.cardText}>
-              Agende sua retirada com facilidade
-            </Text>
-          </View>
-
-          <View style={styles.card}>
-            <Text style={styles.cardIcon}>💳</Text>
-            <Text style={styles.cardText}>
-              Consulte dados do financiamento
-            </Text>
-          </View>
-        </View>
-
-        <Text style={styles.footer}>
-          © {new Date().getFullYear()} Toyota do Brasil
-        </Text>
       </ScrollView>
     </SafeAreaView>
   );
